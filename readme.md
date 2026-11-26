@@ -1,31 +1,44 @@
 <h1 align="center">Hi 👋, I'm Ayyappan N</h1>
-<h3 align="center">An aspiring Full Stack Developer from India with a Mechanical Engineering background, passionate about building scalable and efficient web applications.</h3>
+<h3 align="center">Data Analyst | Python • SQL • Power BI • Advanced Excel</h3>
+<p align="center">I turn raw data into clear insights and dashboards that help teams make better decisions. My Mechanical Engineering background gives me a structured, problem-solving approach to analysis.</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ayyappan-codes&label=Profile%20views&color=0e75b6&style=flat" alt="ayyappan-codes" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=ayyappan-codes&label=Profile%20views&color=0e75b6&style=flat" alt="ayyappan-codes" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ayyappan-codes" alt="ayyappan-codes" /></a> </p>
+- 📊 I work with **Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, Power BI and Advanced Excel**
 
-- 🌱 I’m currently learning **Python, SQL, HTML5, CSS3, JavaScript, Django, React JS, Power Bi**
+- 🔍 I'm building end-to-end analysis projects: data cleaning, EDA, dashboards and business insights
 
-- 👯 I’m looking to collaborate on **Web Development Projects**
+- 🎯 I'm looking for **Data Analyst / BI Analyst** roles in Bengaluru or remote
 
-- 🤝 I’m looking for help with **JavaScript Projects**
+- 👯 I'm open to collaborating on **data analysis and dashboard projects**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Ayyappan-codes](https://github.com/Ayyappan-codes)
 
-- 💬 Ask me about **Python, SQL, Web Technologies**
+- 💬 Ask me about **Python, SQL, Power BI and data visualization**
 
 - 📫 How to reach me **ayyappan23akash@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="YOUR-LINKEDIN-URL" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ayyappan23akash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="left">
+<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
+<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
+<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
+<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a>
+</p>
+<p align="left">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ayyappan-codes&show_icons=true&locale=en&layout=compact" alt="ayyappan-codes" /></p>
+<h3 align="left">Featured Projects:</h3>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ayyappan-codes&show_icons=true&locale=en" alt="ayyappan-codes" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ayyappan-codes&" alt="ayyappan-codes" /></p>
+| Project | What it shows | Tools |
+|---|---|---|
+| [Project 1 name](link) | One line on the problem and result | Python, Pandas |
+| [Project 2 name](link) | One line on the problem and result | Power BI, SQL |
