@@ -40,5 +40,4 @@
 
 | Project | What it shows | Tools |
 |---|---|---|
-| [Project 1 name](link) | One line on the problem and result | Python, Pandas |
-| [Project 2 name](link) | One line on the problem and result | Power BI, SQL |
+| [AI-Powered Retail Sales Analysis](https://github.com/Ayyappan-codes/ai-powered-retail-sales-analysis) | Power BI dashboard with an AI insight that updates with the filters; found that order lines discounted above 20% lost about $135K | Python, SQL, Power BI, Ollama |
