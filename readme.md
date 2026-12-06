@@ -8,7 +8,7 @@
 
 - 🔍 I'm building end-to-end analysis projects: data cleaning, EDA, dashboards and business insights
 
-- 🎯 I'm looking for **Data Analyst / BI Analyst** roles in Bengaluru or remote
+- 🎯 I'm looking for **QA Engineer / Data Analyst / BI Analyst** roles in Bengaluru or remote
 
 - 👯 I'm open to collaborating on **data analysis and dashboard projects**
 
