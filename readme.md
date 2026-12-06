@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ayyappan N</h1>
-<h3 align="center">Data Analyst | Python • SQL • Power BI • Advanced Excel</h3>
+<h3 align="center"> QA Engineer | Data Analyst | Python • SQL • Power BI • Advanced Excel</h3>
 <p align="center">I turn raw data into clear insights and dashboards that help teams make better decisions. My Mechanical Engineering background gives me a structured, problem-solving approach to analysis.</p>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=ayyappan-codes&label=Profile%20views&color=0e75b6&style=flat" alt="ayyappan-codes" /> </p>
@@ -8,7 +8,7 @@
 
 - 🔍 I'm building end-to-end analysis projects: data cleaning, EDA, dashboards and business insights
 
-- 🎯 I'm looking for **QA Engineer / Data Analyst / BI Analyst** roles in Bengaluru or remote
+- 🎯 I'm looking for **Automation Test Engineer / Data Analyst / BI Analyst** roles in Bengaluru or remote
 
 - 👯 I'm open to collaborating on **data analysis and dashboard projects**
 
